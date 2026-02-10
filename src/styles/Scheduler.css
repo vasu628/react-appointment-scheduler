@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.scheduler-root {
+    display: flex;
+    height: 100vh;
+    background: #e9eef3;
+    font-size: 12px;
+}
+
+.time-column {
+    width: 40px;
+    background: #f3f3f3;
+    border-right: 1px solid #cfcfcf;
+}
+
+.time-slot {
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+    font-size: 11px;
+    color: #555;
+    border-bottom: 1px solid #ddd;
+}
+
+.provider-wrapper {
+    display: flex;
+    flex: 1;
+    overflow-x: auto;
+}
+
+.provider-column {
+    width: 200px;
+    min-width: 200px;
+    background: #fff;
+    border-right: 1px solid #cfcfcf;
+    display: flex;
+    flex-direction: column;
+}
+
+.provider-header {
+    height: 32px;
+    background: #dbe7f3;
+    border-bottom: 1px solid #bfcddb;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.provider-header .count {
+    font-size: 11px;
+    color: #555;
+}
+
+.provider-body {
+    position: relative;
+    height: calc(100vh - 32px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-bottom: 20px;
+}
+
+.appointment {
+    position: absolute;
+    left: 0px;
+    right: 6px;
+    height: 38px;
+    padding: 6px 8px;
+    border-radius: 2px 10px 1px 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    box-shadow: inset -4px 0 rgba(0, 0, 0, 0.15);
+}
+
+.appointment:hover {
+    filter: brightness(0.97);
+}
+
+.yellow {
+    background: #fff3c4;
+}
+
+.green {
+    background: #d9f2d9;
+}
+
+.purple {
+    background: #e6ddff;
+}
+
+.pink {
+    background: #ffd9e6;
+}
+
+.blue {
+    background: #d9ecff;
+}
+
+.orange {
+    background: #ffe4c2;
+}
